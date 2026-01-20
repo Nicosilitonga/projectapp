@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    deprecated_member_use: ignore
+    avoid_print: ignore
+    dead_code: ignore
+    unused_import: ignore
+    library_private_types_in_public_api: ignore
+    undefined_hidden_name: ignore
+    unnecessary_null_comparison: ignore
+    non_constant_identifier_names: ignore
+    use_super_parameters: ignore
+
+linter:
+  rules:
+    prefer_single_quotes: false

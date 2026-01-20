@@ -1,0 +1,40 @@
+name: projectapp
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & State
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+
+  # Network
+  http: ^1.2.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Database (Drift)
+  drift: ^2.18.0
+drift_flutter: ^0.2.8
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # Drift code generator
+  build_runner: ^2.4.11
+  drift_dev: ^2.18.0
+
+flutter:
+  uses-material-design: true
